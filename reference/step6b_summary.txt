@@ -1,0 +1,42 @@
+members found (23): ['ball_only', 'div_et', 'div_et_ball', 'div_et_ball_runup', 'div_et_pitch', 'div_et_runup', 'div_et_v2', 'div_hgb', 'div_l31', 'div_l7', 'pitch_only', 'pose_v1', 'pose_v1hq', 'pose_v2b5', 'pose_v2hq_ball_b5', 'pose_v2hq_ball_runup_b5', 'pose_v2hq_pitch_b5', 'pose_v2hq_runup_b5', 'pose_v2hqb5', 'runup_only', 'seq_cnn_hq', 'seq_gru_hq', 'seq_gru_std']
+
+===== single members (mean of 3 seeds) =====
+  ball_only                  0.5466 +/- 0.0041
+  div_et                     0.7490 +/- 0.0051
+  div_et_ball                0.7489 +/- 0.0042
+  div_et_ball_runup          0.7444 +/- 0.0036
+  div_et_pitch               0.7484 +/- 0.0051
+  div_et_runup               0.7455 +/- 0.0035
+  div_et_v2                  0.7350 +/- 0.0011
+  div_hgb                    0.7408 +/- 0.0018
+  div_l31                    0.7408 +/- 0.0048
+  div_l7                     0.7429 +/- 0.0044
+  pitch_only                 0.6462 +/- 0.0010
+  pose_v1                    0.7347 +/- 0.0081
+  pose_v1hq                  0.7391 +/- 0.0025
+  pose_v2b5                  0.7372 +/- 0.0042
+  pose_v2hq_ball_b5          0.7450 +/- 0.0035
+  pose_v2hq_ball_runup_b5    0.7416 +/- 0.0042
+  pose_v2hq_pitch_b5         0.7423 +/- 0.0023
+  pose_v2hq_runup_b5         0.7420 +/- 0.0044
+  pose_v2hqb5                0.7459 +/- 0.0023
+  runup_only                 0.4995 +/- 0.0025
+  seq_cnn_hq                 0.7156 +/- 0.0030
+  seq_gru_hq                 0.7108 +/- 0.0052
+  seq_gru_std                0.7000 +/- 0.0055
+
+===== pre-declared equal-weight candidates, paired per seed vs C4 =====
+  C4         0.7504 +/- 0.0013 | gain +0.0000 (seeds +0.0000 +0.0000 +0.0000) | kick 0.6797 gk 0.9151  [4 members]
+  C4_pitch   0.7518 +/- 0.0031 | gain +0.0015 (seeds +0.0028 +0.0028 -0.0012) | kick 0.6815 gk 0.9159  [6 members]
+  C4_ball    0.7520 +/- 0.0044 | gain +0.0017 (seeds +0.0037 +0.0042 -0.0029) | kick 0.6818 gk 0.9159  [6 members]
+  C4_runup   0.7498 +/- 0.0032 | gain -0.0005 (seeds +0.0008 +0.0010 -0.0034) | kick 0.6790 gk 0.9151  [6 members]
+  C4_seq     0.7531 +/- 0.0023 | gain +0.0027 (seeds -0.0002 +0.0057 +0.0028) | kick 0.6841 gk 0.9141  [7 members]
+  C4_div     0.7534 +/- 0.0059 | gain +0.0031 (seeds +0.0051 +0.0077 -0.0036) | kick 0.6841 gk 0.9151  [9 members]
+  all_equal  0.7518 +/- 0.0035 | gain +0.0014 (seeds +0.0022 +0.0040 -0.0018) | kick 0.6818 gk 0.9151  [23 members]
+
+===== nested CV of the selection procedure (choice made without the outer fold's labels) =====
+  nested score 0.7521 vs C4 0.7504 | gain +0.0017 (seeds +0.0021 +0.0049 -0.0018)
+  inner choices over 15 outer folds: {'C4_div': 8, 'C4_seq': 4, 'C4': 3}
+
+DECISION: C4  (no candidate passed all three rules - keep C4)
+sub_A_C4.csv vs sub_ens_role3.csv (should be ~identical): kick differs 0, keeper differs 0

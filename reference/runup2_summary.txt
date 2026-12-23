@@ -1,0 +1,11 @@
+  ru2_only           0.5851 +/- 0.0053 | kick 0.4813 gk 0.8272
+  pose_v2hq_ru2_b5   0.7428 +/- 0.0054 | kick 0.6697 gk 0.9133
+  div_et_ru2         0.7446 +/- 0.0056 | kick 0.6710 gk 0.9162
+  ru2_gru            0.5602 +/- 0.0031 | kick 0.4846 gk 0.7364
+  pose_v2hqb5        0.7459 +/- 0.0023 | kick 0.6744 gk 0.9128
+===== candidates fixed in advance, paired per seed vs C4 =====
+  C4          0.7504 +/- 0.0013 | gain +0.0000 (seeds +0.0000 +0.0000 +0.0000)
+  C4_ru2      0.7510 +/- 0.0061 | gain +0.0006 (seeds +0.0047 +0.0034 -0.0062)
+  C4_ru2_gru  0.7494 +/- 0.0044 | gain -0.0009 (seeds -0.0002 +0.0028 -0.0054)
+nested CV of the choice: 0.7507 vs C4 0.7504 | gain +0.0003 (seeds +0.0023 -0.0014 +0.0000) | inner picks {'C4': 8, 'C4_ru2': 7}
+DECISION: C4  (no candidate passed all three rules - keep C4)

@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+opencv-python
+tqdm
+matplotlib
+jupyter
+# Optional full vision and transformer experiments:
+torch
+torchvision
+transformers
+safetensors
+ultralytics
+rtmlib
+onnxruntime

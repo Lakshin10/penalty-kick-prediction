@@ -1,0 +1,15 @@
+{
+ "python": "3.14.9",
+ "numpy": "2.5.2",
+ "pandas": "3.1.0",
+ "sklearn": "1.9.1",
+ "lightgbm": "4.7.0",
+ "cv2": "5.0.0",
+ "torch": "2.14.1+cu126",
+ "torchvision": "0.29.1+cu126",
+ "ultralytics": "8.4.189",
+ "rtmlib": "?",
+ "onnxruntime": "1.31.0",
+ "tqdm": "4.70.1",
+ "scipy": "1.18.1"
+}
