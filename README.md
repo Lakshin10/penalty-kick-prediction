@@ -2,7 +2,7 @@
 
 Given a short broadcast clip that ends just before the foot meets the ball, predict which way the kick goes and which way the goalkeeper moves. Built for a CS-GY 6643 (Computer Vision, NYU, Fall 2026) Kaggle competition.
 
-**Public leaderboard: 0.77611** (course baseline: 0.52277) · Team CodeDINOs: Achint Kiran and Lakshin Nagpal · [Project page with demo](https://lakshin10.github.io/projects/penalty/)
+**Public leaderboard: 0.77611** (course baseline: 0.52277) · Team CodeDINOs: Achint Kiran and Lakshin Nagpal · [Project page with demo](https://lakshin10.github.io/projects/penalty/) · [What I learned from the top solution](docs/LESSONS_FROM_THE_WINNER.md)
 
 ## The problem
 
